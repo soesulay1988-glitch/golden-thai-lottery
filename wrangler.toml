@@ -1,6 +1,9 @@
 name = "golden-thai-lottery"
+main = "worker.js"
 compatibility_date = "2026-09-10"
 
 [assets]
 directory = "./original_cloudflare_ready/dist/public"
+binding = "ASSETS"
 not_found_handling = "single-page-application"
+run_worker_first = ["/api/*"]
